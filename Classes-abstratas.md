@@ -1,0 +1,1 @@
+• Não podem ser instanciadas.
